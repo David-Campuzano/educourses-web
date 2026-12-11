@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduCourses - Inscripción</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Edu<span>Courses</span></div>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="cursos.html">Cursos</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="login.html" class="btn-login">Iniciar sesión</a></li>
+        </ul>
+    </nav>
+
+    <section class="section">
+        <h2 class="section-title">Inscríbete a un curso</h2>
+        <p class="section-subtitle">Completa el formulario y asegura tu cupo</p>
+
+        <div class="inscripcion-container">
+
+            <div class="inscripcion-info">
+                <h3>¿Por qué inscribirte con nosotros?</h3>
+                <ul>
+                    <li>✅ Docentes certificados y con experiencia</li>
+                    <li>✅ Grupos reducidos para mejor aprendizaje</li>
+                    <li>✅ Certificación al finalizar el curso</li>
+                    <li>✅ Material didáctico incluido</li>
+                    <li>✅ Horarios flexibles</li>
+                </ul>
+                <p class="inscripcion-note">Después de enviar el formulario, recibirás un correo con los detalles de pago y confirmación.</p>
+            </div>
+
+            <form class="inscripcion-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Nombres</label>
+                        <input type="text" placeholder="Tus nombres">
+                    </div>
+                    <div class="form-group">
+                        <label>Apellidos</label>
+                        <input type="text" placeholder="Tus apellidos">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Cédula</label>
+                        <input type="text" placeholder="Número de cédula">
+                    </div>
+                    <div class="form-group">
+                        <label>Edad</label>
+                        <input type="number" placeholder="Tu edad">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Correo electrónico</label>
+                    <input type="email" placeholder="tu@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label>Curso al que te inscribes</label>
+                    <select>
+                        <option>Programación en Python - $450.000</option>
+                        <option>Diseño Gráfico - $380.000</option>
+                        <option>Inglés Conversacional - $320.000</option>
+                        <option>Marketing Digital - $420.000</option>
+                        <option>Excel Avanzado - $350.000</option>
+                        <option>Fotografía Digital - $300.000</option>
+                        <option>Administración de Empresas - $480.000</option>
+                        <option>Diseño Web - $460.000</option>
+                        <option>Contabilidad Básica - $330.000</option>
+                        <option>Cocina Internacional - $400.000</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Fecha de inicio preferida</label>
+                    <input type="date">
+                </div>
+
+                <div class="form-group">
+                    <label>Comentarios adicionales</label>
+                    <textarea rows="3" placeholder="¿Algo que debamos saber?"></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary btn-full">Enviar inscripción</button>
+            </form>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 EduCourses - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>

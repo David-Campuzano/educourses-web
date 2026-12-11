@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduCourses - Mi Panel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-body">
+
+    <aside class="sidebar">
+        <div class="sidebar-logo">Edu<span>Courses</span></div>
+        <ul class="sidebar-menu">
+            <li><a href="panel-estudiante.html" class="active">🏠 Mi panel</a></li>
+            <!-- <li><a href="cursos.html">📚 Catálogo de cursos</a></li> -->
+            <li><a href="login.html" class="logout">🚪 Cerrar sesión</a></li>
+        </ul>
+    </aside>
+
+    <main class="admin-main">
+        <header class="admin-header">
+            <div class="admin-header-text">
+                <h1>Mi panel</h1>
+                <p>Bienvenido, Juan Rodríguez</p>
+            </div>
+            <div class="admin-user">
+                <div class="admin-user-avatar">J</div>
+                <div>
+                    <div class="admin-user-name">Juan Rodríguez</div>
+                    <div class="admin-user-role">Estudiante</div>
+                </div>
+            </div>
+        </header>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">📚</div>
+                <div>
+                    <div class="stat-number">1</div>
+                    <div class="stat-label">Curso activo</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🎓</div>
+                <div>
+                    <div class="stat-number">0</div>
+                    <div class="stat-label">Certificados</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">📅</div>
+                <div>
+                    <div class="stat-number">2</div>
+                    <div class="stat-label">Meses restantes</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">💰</div>
+                <div>
+                    <div class="stat-number">$450K</div>
+                    <div class="stat-label">Invertido</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="admin-section">
+            <h2>Mi curso activo</h2>
+            <div class="curso-activo">
+                <div class="curso-activo-img" style="background-image: url('https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=600');"></div>
+                <div class="curso-activo-info">
+                    <h3>Programación en Python</h3>
+                    <p><strong>Profesor:</strong> Ing. Carlos Ramírez</p>
+                    <p><strong>Duración:</strong> 3 meses</p>
+                    <p><strong>Fecha de inicio:</strong> 15/01/2026</p>
+                    <p><strong>Fecha de fin:</strong> 15/04/2026</p>
+                    <p><strong>Estado:</strong> <span class="badge-activo">En curso</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="admin-section">
+            <h2>Mi información</h2>
+            <div class="info-grid">
+                <div><strong>Nombres:</strong> Juan</div>
+                <div><strong>Apellidos:</strong> Rodriguez Perez</div>
+                <div><strong>Cédula:</strong> 1001001001</div>
+                <div><strong>Edad:</strong> 19 años</div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
